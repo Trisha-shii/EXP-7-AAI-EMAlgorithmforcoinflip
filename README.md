@@ -1,11 +1,11 @@
-Exp:7 - Expectation–Maximization for the Two-Coin Flipping Experiment
+###Exp:7 - Expectation–Maximization for the Two-Coin Flipping Experiment
 By: Dr N.SARAVANAN - Assistant Professor,AIML,SEC
 This project implements the coin-flipping Expectation–Maximization (EM) example demonstrated in the supplied video. It estimates the probability of heads for two coins when the identity of the coin used in each experiment is unknown.
 
-AIM
+###AIM
 To implement the Expectation-Maximization (EM) algorithm for a two-coin flipping experiment and estimate the probability of heads for Coin A and Coin B when the coin identity is unknown.
 
-ALGORITHM
+###ALGORITHM
 Initialize the head probabilities of Coin A and Coin B as 0.60 and 0.50, with equal prior probabilities of 0.50.
 
 Read the experiments containing the observed number of heads and tails from five coin-flipping experiments.
