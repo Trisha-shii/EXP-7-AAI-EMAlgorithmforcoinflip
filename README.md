@@ -132,7 +132,8 @@ if __name__ == "__main__":
 
 ## **OUTPUT**
 
-<img width="370" height="343" alt="image" src="https://github.com" />
+<img width="739" height="685" alt="image" src="https://github.com/user-attachments/assets/e353322b-eb42-4357-9d5b-14a2240d7ab7" />
+
 
 ## **RESULT**
 
